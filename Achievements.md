@@ -21,4 +21,4 @@
   * _Gérer le cas des divisons_ :-1: 
   * _Nettoyage code avec ajout commentaire pour chaque fonction_ :-1: 
   * _Cas du ! (not)_ :-1: 
-  * * _Tester le code produit (msm.c) : launch : `./prgm [nom_fichier] -d -d`_ :-1: 
+  * * _Tester le code produit (msm.c) : launch :_ `./prgm [nom_fichier] -d -d` :-1: 
