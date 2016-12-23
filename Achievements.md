@@ -19,3 +19,4 @@
   * _Gérer le cas des fonctions_ :-1: 
   * _Gérer le cas des affectations_ :-1: 
   * _Gérer le cas des divisons_ :-1: 
+  * _Nettoyage code avec ajout commentaire pour chaque fonction_ :-1: 
