@@ -22,3 +22,4 @@
   * _Nettoyage code avec ajout commentaire pour chaque fonction_ :-1: 
   * _Cas du ! (not)_ :-1: 
   * _Tester le code produit (msm.c) : launch :_ `./prgm [nom_fichier] -d -d` :-1: 
+  * _Ecriture du code dans un fichier_ :-1: 
