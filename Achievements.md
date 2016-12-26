@@ -15,6 +15,8 @@
 #TODO list : 
  * **Analyseur** : 
   * _Ne reconnait pas les "if" dans un main_ :-1: 
+  * _Ne reconnait pas les ! (not)_ :-1: 
+  * _if (1) => ne fonctionne pas_ :-1: 
  * **Code Generator** : 
   * _Gérer le cas des variables avec la Table des symboles_ :-1: 
   * _Gérer le cas des fonctions_ :-1: 
