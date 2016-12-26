@@ -11,6 +11,7 @@
  * if
  * loop :+1: 
  * Ecriture du code dans un fichier :+1: 
+ * Compte le nombre de variable dans chaque bloc puis drop :+1: 
 
 #TODO list : 
  * **Analyseur** : 
