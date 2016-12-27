@@ -15,7 +15,7 @@
 
 #TODO list : 
  * **Analyseur** : 
-  * _Ne reconnait pas les_ `if`_ dans un main_ :-1: 
+  * _Ne reconnait pas les_ `if` _dans un main_ :-1: 
   * _Ne reconnait pas les_ `!` _(not)_ :-1: 
   * `if (1)` _=> ne fonctionne pas_ :-1: 
   * _Fonctions:_ `return` _ne passe pas_ :-1: 
