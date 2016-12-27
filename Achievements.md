@@ -15,16 +15,17 @@
 
 #TODO list : 
  * **Analyseur** : 
-  * _Ne reconnait pas les "if" dans un main_ :-1: 
-  * _Ne reconnait pas les ! (not)_ :-1: 
-  * _if (1) => ne fonctionne pas_ :-1: 
-  * _Fonctions: return ne passe pas_ :-1: 
+  * _Ne reconnait pas les _`if`_ dans un main_ :-1: 
+  * _Ne reconnait pas les_ `!` _(not)_ :-1: 
+  * `if`_ (1) => ne fonctionne pas_ :-1: 
+  * _Fonctions: _`return`_ ne passe pas_ :-1: 
+  * _Bloquer_ `a;` ?
  * **Code Generator** : 
   * _Gérer le cas des variables avec la Table des symboles_ :-1: 
   * _Gérer le cas des fonctions_ :-1: 
   * _Gérer le cas des affectations_ :-1: 
   * _Gérer le cas des divisons par 0_ :-1: 
   * _Nettoyage code avec ajout commentaire pour chaque fonction_ :-1: 
-  * _Cas du ! (not)_ :-1: 
+  * _Cas du _`!`_ (not)_ :-1: 
   * _Tester le code produit (msm.c) : launch :_ `./prgm [nom_fichier] -d -d` :-1: 
 
