@@ -12,12 +12,12 @@
  * loop :+1: 
  * Ecriture du code dans un fichier :+1: 
  * Compte le nombre de variable dans chaque bloc puis drop :+1: 
+ * Condition peut être de la forme `if (1)`
 
 #TODO list : 
  * **Analyseur** : 
   * _Ne reconnait pas les_ `if` _dans un main_ :-1: 
   * _Ne reconnait pas les_ `!` _(not)_ :-1: 
-  * `if (1)` _=> ne fonctionne pas_ :-1: 
   * _Fonctions:_ `return` _ne passe pas_ :-1: 
   * _Bloquer_ `a;` :-1: 
   * _On ne peut avoir la même variable dans 2 fonctions différentes_ :-1: 
