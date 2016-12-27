@@ -21,6 +21,7 @@
   * _Fonctions:_ `return` _ne passe pas_ :-1: 
   * _Bloquer_ `a;` :-1: 
   * _On ne peut avoir la même variable dans 2 fonctions différentes_ :-1: 
+  * _Gérer_ `a = -1;` :-1: 
  * **Code Generator** : 
   * _Gérer le cas des variables avec la Table des symboles_ :-1: 
   * _Gérer le cas des fonctions_ :-1: 
