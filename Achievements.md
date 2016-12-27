@@ -19,7 +19,8 @@
   * _Ne reconnait pas les_ `!` _(not)_ :-1: 
   * `if (1)` _=> ne fonctionne pas_ :-1: 
   * _Fonctions:_ `return` _ne passe pas_ :-1: 
-  * _Bloquer_ `a;` ?
+  * _Bloquer_ `a;` :-1: 
+  * _On ne peut avoir la même variable dans 2 fonctions différentes_ :-1: 
  * **Code Generator** : 
   * _Gérer le cas des variables avec la Table des symboles_ :-1: 
   * _Gérer le cas des fonctions_ :-1: 
