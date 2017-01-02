@@ -23,6 +23,7 @@
   * _On ne peut avoir la même variable dans 2 fonctions différentes_ :-1: 
   * _Gérer_ `a = -1;` ==> Ajotuer un 2ème fils égale à 0 :-1: 
  * **Code Generator** : 
+  * _Gérer l'expression de fin pour les for_ :-1: 
   * _Gérer le cas des variables avec la Table des symboles_ :-1: 
   * _Gérer le cas des fonctions_ :-1: 
   * _Gérer le cas des affectations_ :-1: 
