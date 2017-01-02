@@ -31,4 +31,5 @@
   * _Nettoyage code avec ajout commentaire pour chaque fonction_ :-1: 
   * _Cas du_ `!` _(not)_ :-1: 
   * _Tester le code produit (msm.c) : launch :_ `./prgm [nom_fichier] -d -d` :-1: 
+  * _Adapter le programme pour que l'on puisse saisir un nom de fichier_ :-1: 
 
