@@ -17,11 +17,12 @@
  * Compte le nombre de variable dans chaque bloc puis drop :+1: 
  * Condition peut être de la forme `if (1)` 👍 
  * _Gérer le cas des affectations_ 👍  
+ * _Adapter le programme pour que l'on puisse saisir un nom de fichier_ 👍  
 
 
 #TODO list : 
  * **Analyseur** : 
  * **Code Generator** :  
   * _Gérer le cas des divisons par 0_ :-1:  
-  * _Adapter le programme pour que l'on puisse saisir un nom de fichier_ :-1: 
+
 
