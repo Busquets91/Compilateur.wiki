@@ -21,11 +21,7 @@
 
 #TODO list : 
  * **Analyseur** : 
-  * _Fonctions:_ `return` _ne passe pas_ :-1: 
-  * _On ne peut avoir la même variable dans 2 fonctions différentes_ :-1: 
  * **Code Generator** :  
-  * _Gérer le cas des fonctions_ :-1: 
   * _Gérer le cas des divisons par 0_ :-1:  
-  * _Tester le code produit (msm.c) : launch :_ `./prgm [nom_fichier] -d -d` :-1: 
   * _Adapter le programme pour que l'on puisse saisir un nom de fichier_ :-1: 
 
